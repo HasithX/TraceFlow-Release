@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "tpl_mandala_lotus",
+      "title": "Sacred Lotus Mandala",
+      "category": "Mandalas",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/mandala_lotus.png",
+      "tags": [
+        "mandala",
+        "lotus",
+        "symmetry"
+      ],
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "tpl_mandala_sun",
+      "title": "Radial Sunburst Mandala",
+      "category": "Mandalas",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/mandala_sunburst.png",
+      "tags": [
+        "mandala",
+        "geometry"
+      ],
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "tpl_sacred_compass",
+      "title": "Flower of Life Compass",
+      "category": "Mandalas",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/sacred_compass.png",
+      "tags": [
+        "sacred",
+        "circles"
+      ],
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "tpl_cat_minimal",
+      "title": "Serene Cat Line Art",
+      "category": "Animals",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/animal_cat_minimal.png",
+      "tags": [
+        "cat",
+        "minimal",
+        "pet"
+      ],
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "tpl_owl_lines",
+      "title": "Woodland Owl Study",
+      "category": "Animals",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/animal_owl_lines.png",
+      "tags": [
+        "owl",
+        "bird",
+        "feathers"
+      ],
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "tpl_butterfly",
+      "title": "Monarch Wing Symmetry",
+      "category": "Animals",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/animal_butterfly.png",
+      "tags": [
+        "butterfly",
+        "symmetry"
+      ],
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "tpl_monstera",
+      "title": "Monstera Leaf Contour",
+      "category": "Botanical",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/botanical_monstera.png",
+      "tags": [
+        "leaf",
+        "plant",
+        "botanical"
+      ],
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "tpl_lotus_stem",
+      "title": "Floating Lotus Bloom",
+      "category": "Botanical",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/botanical_lotus_stem.png",
+      "tags": [
+        "lotus",
+        "flower",
+        "zen"
+      ],
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "tpl_rose",
+      "title": "Spiral Rose Botanical",
+      "category": "Botanical",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/botanical_rose.png",
+      "tags": [
+        "rose",
+        "flower"
+      ],
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "tpl_loomis_head",
+      "title": "Loomis Head Proportions",
+      "category": "Portraits",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/portrait_loomis_front.png",
+      "tags": [
+        "portrait",
+        "anatomy",
+        "face"
+      ],
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "tpl_eye_study",
+      "title": "Anatomical Eye Study",
+      "category": "Portraits",
+      "difficulty": "Hard",
+      "assetPath": "assets/templates/portrait_eye_study.png",
+      "tags": [
+        "eye",
+        "portrait",
+        "shading"
+      ],
+      "estimatedMinutes": 25
+    },
+    {
+      "id": "tpl_hand_study",
+      "title": "Constructive Hand Planes",
+      "category": "Portraits",
+      "difficulty": "Hard",
+      "assetPath": "assets/templates/portrait_hand_proportions.png",
+      "tags": [
+        "hand",
+        "anatomy"
+      ],
+      "estimatedMinutes": 25
+    },
+    {
+      "id": "tpl_stupa_arch",
+      "title": "Traditional Stupa Silhouette",
+      "category": "Architecture",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/arch_temple_stupa.png",
+      "tags": [
+        "temple",
+        "stupa",
+        "architecture"
+      ],
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "tpl_perspective_cube",
+      "title": "2-Point Perspective Block",
+      "category": "Architecture",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/arch_perspective_cube.png",
+      "tags": [
+        "perspective",
+        "3d",
+        "architecture"
+      ],
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "tpl_anime_head",
+      "title": "Anime Character Guide",
+      "category": "Character",
+      "difficulty": "Medium",
+      "assetPath": "assets/templates/anime_head_guide.png",
+      "tags": [
+        "anime",
+        "character",
+        "face"
+      ],
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "tpl_calligraphy",
+      "title": "Ornamental Flourish Crest",
+      "category": "Character",
+      "difficulty": "Easy",
+      "assetPath": "assets/templates/calligraphy_flourish.png",
+      "tags": [
+        "calligraphy",
+        "line",
+        "flourish"
+      ],
+      "estimatedMinutes": 10
+    }
+  ],
+  "challenges": [
+    {
+      "id": "chg_5m_cat",
+      "title": "5-Minute Mindful Warmup",
+      "description": "Trace the Serene Cat cleanly in one calm breath-paced session instead of scrolling.",
+      "templateId": "tpl_cat_minimal",
+      "targetMinutes": 5,
+      "difficulty": "Easy",
+      "isDaily": true
+    },
+    {
+      "id": "chg_15m_lotus",
+      "title": "15-Minute Zen Mandala",
+      "description": "Focus on steady symmetric petals using Clean Ink Outline mode.",
+      "templateId": "tpl_mandala_lotus",
+      "targetMinutes": 15,
+      "difficulty": "Medium",
+      "isDaily": false
+    },
+    {
+      "id": "chg_20m_loomis",
+      "title": "Portrait Foundation Drill",
+      "description": "Practice brow, nose, and jaw alignments with the 4x4 proportion grid.",
+      "templateId": "tpl_loomis_head",
+      "targetMinutes": 20,
+      "difficulty": "Medium",
+      "isDaily": false
+    },
+    {
+      "id": "chg_10m_perspective",
+      "title": "Horizon & Vanishing Lines",
+      "description": "Lock down crisp architectural perspective lines without a ruler.",
+      "templateId": "tpl_perspective_cube",
+      "targetMinutes": 10,
+      "difficulty": "Easy",
+      "isDaily": false
+    },
+    {
+      "id": "chg_25m_eye",
+      "title": "Deep Focus Shading Study",
+      "description": "Switch to Value Shading Map mode and block in iris highlights and lid shadows.",
+      "templateId": "tpl_eye_study",
+      "targetMinutes": 25,
+      "difficulty": "Hard",
+      "isDaily": false
+    },
+    {
+      "id": "chg_15m_stupa",
+      "title": "Heritage Architecture Trace",
+      "description": "Capture the balanced tiers and dome curve of a traditional stupa.",
+      "templateId": "tpl_stupa_arch",
+      "targetMinutes": 15,
+      "difficulty": "Medium",
+      "isDaily": false
+    }
+  ]
+}
