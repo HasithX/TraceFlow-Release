@@ -34,16 +34,16 @@
 
 ## Download & Install
 
-1. Open the [Releases Page](https://github.com/HasithX/TraceFlow-Release/releases/latest) and download **`TraceFlow-v1.1-release.apk`**.
+1. Open the [Releases Page](https://github.com/HasithX/TraceFlow-Release/releases/latest) and download **`TraceFlow-v1.2-release.apk`**.
 2. Open the downloaded `.apk` on your Android phone (`Android 6.0+` / API 23+).
 3. Allow **"Install unknown apps"** if prompted by your browser or file manager.
 4. Launch TraceFlow, sign in or create an account, and allow Camera permission for AR paper tracing.
 
-### Latest Release Verification (`v1.1.0`)
+### Latest Release Verification (`v1.2.0`)
 
 | File | Minimum Android | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `TraceFlow-v1.1-release.apk` | Android 6.0+ (API 23+) | `c6837d188bfc2696ed694dc1ee761d9b2485d862ea40fa97bea958dc592e1f87` |
+| `TraceFlow-v1.2-release.apk` | Android 6.0+ (API 23+) | `c4f00cb9f15aa9505c74c353ee9801aab079abeae5be6740aabaa612a073de05` |
 
 ---
 
